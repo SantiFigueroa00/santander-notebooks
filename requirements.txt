@@ -1,0 +1,40 @@
+# Santander Customer Transaction Prediction
+# Requirements File
+# Python 3.8+
+
+# Core Data Science
+pandas==1.5.3
+numpy==1.24.3
+scipy==1.10.1
+
+# Machine Learning
+scikit-learn==1.2.2
+torch==2.0.1
+torchvision==0.15.2
+
+# Visualization
+matplotlib==3.7.1
+seaborn==0.12.2
+plotly==5.14.1
+
+# Progress bars and utilities
+tqdm==4.65.0
+jupyter==1.0.0
+notebook==6.5.4
+ipywidgets==8.0.6
+
+# Optional: Advanced ML (si quieres probar otros modelos)
+# lightgbm==3.3.5
+# xgboost==1.7.5
+# catboost==1.2
+
+# Optional: Hyperparameter tuning
+# optuna==3.2.0
+
+# Optional: Model interpretation
+# shap==0.41.0
+
+# Development tools
+black==23.3.0
+flake8==6.0.0
+pytest==7.3.1
